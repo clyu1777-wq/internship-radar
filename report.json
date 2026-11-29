@@ -1,6 +1,23 @@
 {
  "date": "2026-11-29",
- "new_jobs": [],
+ "new_jobs": [
+  {
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557076095",
+   "title": "Research Intern - Deep Learning Group",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076095",
+   "flag": "研究岗·常要研究生,正文未抓到"
+  },
+  {
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557076142",
+   "title": "Research Intern - AI Safety, Alignment, and Post-Training",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557076142",
+   "flag": "研究岗·常要研究生,正文未抓到"
+  }
+ ],
  "failures": [],
  "baseline_added": 0
 }
