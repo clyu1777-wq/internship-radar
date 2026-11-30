@@ -2,14 +2,52 @@
  "date": "2026-11-30",
  "new_jobs": [
   {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557097217",
-   "title": "Research Intern - Machine Learning for Biology and Healthcare",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
-   "flag": "研究岗·常要研究生,正文未抓到"
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9902",
+   "title": "PGC-动画制片助理",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9902",
+   "flag": ""
+  },
+  {
+   "company": "网易雷火(日常实习)",
+   "srckey": "cn:leihuo",
+   "id": "68179",
+   "title": "【精英实习】海外游戏广告创意",
+   "url": "https://leihuo.163.com/campus/#/dailyIntern",
+   "flag": ""
+  },
+  {
+   "company": "网易雷火(日常实习)",
+   "srckey": "cn:leihuo",
+   "id": "68178",
+   "title": "【精英实习】游戏日本市场投放",
+   "url": "https://leihuo.163.com/campus/#/dailyIntern",
+   "flag": ""
+  },
+  {
+   "company": "阿里灵犀互娱",
+   "srckey": "cn:lingxi",
+   "id": "100011560020",
+   "title": "灵犀互娱-主运营-小游戏",
+   "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100011560020",
+   "flag": "校招/实习待确认(正文未抓到)"
+  },
+  {
+   "company": "阿里灵犀互娱",
+   "srckey": "cn:lingxi",
+   "id": "100018640021",
+   "title": "灵犀互娱-客户端主程-广州",
+   "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100018640021",
+   "flag": "校招/实习待确认(正文未抓到)"
   }
  ],
- "failures": [],
+ "failures": [
+  {
+   "company": "微软",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 1
+  }
+ ],
  "baseline_added": 0
 }
