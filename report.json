@@ -1,53 +1,31 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "new_jobs": [
   {
    "company": "米哈游(校招)",
    "srckey": "cn:mihoyo",
-   "id": "9902",
-   "title": "PGC-动画制片助理",
-   "url": "https://jobs.mihoyo.com/#/campus/position/9902",
+   "id": "8837",
+   "title": "营销策划实习生（千星奇域方向）-原神",
+   "url": "https://jobs.mihoyo.com/#/campus/position/8837",
    "flag": ""
   },
   {
-   "company": "网易雷火(日常实习)",
-   "srckey": "cn:leihuo",
-   "id": "68179",
-   "title": "【精英实习】海外游戏广告创意",
-   "url": "https://leihuo.163.com/campus/#/dailyIntern",
+   "company": "库洛游戏",
+   "srckey": "cn:kuro",
+   "id": "7613614314952018226",
+   "title": "鸣潮-商业化运营",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7613614314952018226/detail",
    "flag": ""
   },
   {
-   "company": "网易雷火(日常实习)",
-   "srckey": "cn:leihuo",
-   "id": "68178",
-   "title": "【精英实习】游戏日本市场投放",
-   "url": "https://leihuo.163.com/campus/#/dailyIntern",
+   "company": "完美世界(实习)",
+   "srckey": "cn:wanmei",
+   "id": "fd62673d-8963-4a67-9359-c811dda8a65a",
+   "title": "YYZ-策划实习生",
+   "url": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
    "flag": ""
-  },
-  {
-   "company": "阿里灵犀互娱",
-   "srckey": "cn:lingxi",
-   "id": "100011560020",
-   "title": "灵犀互娱-主运营-小游戏",
-   "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100011560020",
-   "flag": "校招/实习待确认(正文未抓到)"
-  },
-  {
-   "company": "阿里灵犀互娱",
-   "srckey": "cn:lingxi",
-   "id": "100018640021",
-   "title": "灵犀互娱-客户端主程-广州",
-   "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100018640021",
-   "flag": "校招/实习待确认(正文未抓到)"
   }
  ],
- "failures": [
-  {
-   "company": "微软",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
-  }
- ],
+ "failures": [],
  "baseline_added": 0
 }
