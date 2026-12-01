@@ -2,27 +2,59 @@
  "date": "2026-12-01",
  "new_jobs": [
   {
-   "company": "米哈游(校招)",
-   "srckey": "cn:mihoyo",
-   "id": "8837",
-   "title": "营销策划实习生（千星奇域方向）-原神",
-   "url": "https://jobs.mihoyo.com/#/campus/position/8837",
+   "company": "Netic",
+   "srckey": "ashby:netic",
+   "id": "4fdf0ad2-7cc7-465d-8045-80adf42e90f1",
+   "title": "Software Engineer, Intern",
+   "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1",
    "flag": ""
   },
   {
    "company": "库洛游戏",
    "srckey": "cn:kuro",
-   "id": "7613614314952018226",
-   "title": "鸣潮-商业化运营",
-   "url": "https://kurogame.jobs.feishu.cn/campus/position/7613614314952018226/detail",
+   "id": "7703783703331342618",
+   "title": "在研项目-战斗分镜",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7703783703331342618/detail",
    "flag": ""
   },
   {
-   "company": "完美世界(实习)",
-   "srckey": "cn:wanmei",
-   "id": "fd62673d-8963-4a67-9359-c811dda8a65a",
-   "title": "YYZ-策划实习生",
-   "url": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
+   "company": "鹰角网络(校招)",
+   "srckey": "cn:hypergryph",
+   "id": "f561639b-ae0a-448a-80d9-cbb13039ddb2",
+   "title": "项目管理-视频向（实习）",
+   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
+   "flag": ""
+  },
+  {
+   "company": "鹰角网络(校招)",
+   "srckey": "cn:hypergryph",
+   "id": "13f82e64-0e43-484d-ac3e-f18fcca7e75c",
+   "title": "演出动画（实习）",
+   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
+   "flag": ""
+  },
+  {
+   "company": "鹰角网络(校招)",
+   "srckey": "cn:hypergryph",
+   "id": "92472ae1-3c47-41e0-bcd1-4c91148525d7",
+   "title": "游戏灯光师（实习）",
+   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
+   "flag": ""
+  },
+  {
+   "company": "鹰角网络(校招)",
+   "srckey": "cn:hypergryph",
+   "id": "618273f7-1174-4933-a0ff-8db4a530033b",
+   "title": "游戏特效（实习）",
+   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
+   "flag": ""
+  },
+  {
+   "company": "鹰角网络(校招)",
+   "srckey": "cn:hypergryph",
+   "id": "bf44029c-f095-42c2-a28e-015acc6f1243",
+   "title": "影视模型师-CG向（实习）",
+   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
    "flag": ""
   }
  ],
