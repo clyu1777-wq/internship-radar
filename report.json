@@ -1,63 +1,55 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "new_jobs": [
   {
-   "company": "Netic",
-   "srckey": "ashby:netic",
-   "id": "4fdf0ad2-7cc7-465d-8045-80adf42e90f1",
-   "title": "Software Engineer, Intern",
-   "url": "https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1",
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9910",
+   "title": "官方宣发内容编导实习生 - 星布谷地",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9910",
    "flag": ""
   },
   {
-   "company": "库洛游戏",
-   "srckey": "cn:kuro",
-   "id": "7703783703331342618",
-   "title": "在研项目-战斗分镜",
-   "url": "https://kurogame.jobs.feishu.cn/campus/position/7703783703331342618/detail",
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7714219429823007029",
+   "title": "游戏娱乐产品运营实习生 - 抖音电商",
+   "url": "https://jobs.bytedance.com/campus/position/7714219429823007029/detail",
    "flag": ""
   },
   {
-   "company": "鹰角网络(校招)",
-   "srckey": "cn:hypergryph",
-   "id": "f561639b-ae0a-448a-80d9-cbb13039ddb2",
-   "title": "项目管理-视频向（实习）",
-   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7713902133988772149",
+   "title": "增长策略运营实习生 - 抖音运营",
+   "url": "https://jobs.bytedance.com/campus/position/7713902133988772149/detail",
    "flag": ""
   },
   {
-   "company": "鹰角网络(校招)",
-   "srckey": "cn:hypergryph",
-   "id": "13f82e64-0e43-484d-ac3e-f18fcca7e75c",
-   "title": "演出动画（实习）",
-   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
-   "flag": ""
-  },
-  {
-   "company": "鹰角网络(校招)",
-   "srckey": "cn:hypergryph",
-   "id": "92472ae1-3c47-41e0-bcd1-4c91148525d7",
-   "title": "游戏灯光师（实习）",
-   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
-   "flag": ""
-  },
-  {
-   "company": "鹰角网络(校招)",
-   "srckey": "cn:hypergryph",
-   "id": "618273f7-1174-4933-a0ff-8db4a530033b",
-   "title": "游戏特效（实习）",
-   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
-   "flag": ""
-  },
-  {
-   "company": "鹰角网络(校招)",
-   "srckey": "cn:hypergryph",
-   "id": "bf44029c-f095-42c2-a28e-015acc6f1243",
-   "title": "影视模型师-CG向（实习）",
-   "url": "https://jobs.hypergryph.com/campus_apply/hypergryph/26326/#/jobs",
+   "company": "莉莉丝",
+   "srckey": "cn:lilith",
+   "id": "7711284470317418802",
+   "title": "UI设计师（欧美写实SLG）",
+   "url": "https://lilithgames.jobs.feishu.cn/career/position/7711284470317418802/detail",
    "flag": ""
   }
  ],
- "failures": [],
+ "failures": [
+  {
+   "company": "NVIDIA",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 1
+  },
+  {
+   "company": "微软游戏(Xbox/动视暴雪)",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 1
+  },
+  {
+   "company": "微软",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 1
+  }
+ ],
  "baseline_added": 0
 }
