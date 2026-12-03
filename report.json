@@ -1,36 +1,44 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "new_jobs": [
   {
    "company": "米哈游(校招)",
    "srckey": "cn:mihoyo",
-   "id": "9910",
-   "title": "官方宣发内容编导实习生 - 星布谷地",
-   "url": "https://jobs.mihoyo.com/#/campus/position/9910",
+   "id": "9921",
+   "title": "国际化产品运营实习生-崩坏：因缘精灵",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9921",
    "flag": ""
   },
   {
-   "company": "字节游戏",
-   "srckey": "cn:bytedance",
-   "id": "7714219429823007029",
-   "title": "游戏娱乐产品运营实习生 - 抖音电商",
-   "url": "https://jobs.bytedance.com/campus/position/7714219429823007029/detail",
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9920",
+   "title": "日语社媒实习生-崩坏 因缘精灵",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9920",
    "flag": ""
   },
   {
-   "company": "字节游戏",
-   "srckey": "cn:bytedance",
-   "id": "7713902133988772149",
-   "title": "增长策略运营实习生 - 抖音运营",
-   "url": "https://jobs.bytedance.com/campus/position/7713902133988772149/detail",
+   "company": "网易雷火(日常实习)",
+   "srckey": "cn:leihuo",
+   "id": "70538",
+   "title": "游戏数值策划实习生（永劫无间）",
+   "url": "https://leihuo.163.com/campus/#/dailyIntern",
    "flag": ""
   },
   {
-   "company": "莉莉丝",
-   "srckey": "cn:lilith",
-   "id": "7711284470317418802",
-   "title": "UI设计师（欧美写实SLG）",
-   "url": "https://lilithgames.jobs.feishu.cn/career/position/7711284470317418802/detail",
+   "company": "网易雷火(日常实习)",
+   "srckey": "cn:leihuo",
+   "id": "80297",
+   "title": "游戏营销实习生（创意营销方向）",
+   "url": "https://leihuo.163.com/campus/#/dailyIntern",
+   "flag": ""
+  },
+  {
+   "company": "库洛游戏",
+   "srckey": "cn:kuro",
+   "id": "7488288903825475867",
+   "title": "不完全燃烧-客户端开发（系统方向）",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7488288903825475867/detail",
    "flag": ""
   }
  ],
@@ -38,17 +46,17 @@
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 2
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 2
   },
   {
    "company": "微软",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 2
   }
  ],
  "baseline_added": 0
