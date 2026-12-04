@@ -1,36 +1,12 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "new_jobs": [
   {
-   "company": "Amazon/AWS",
-   "srckey": "amazon",
-   "id": "10620592",
-   "title": "Robotics - System Admin Engineer Intern 2027",
-   "url": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
-   "flag": ""
-  },
-  {
-   "company": "Amazon/AWS",
-   "srckey": "amazon",
-   "id": "10620015",
-   "title": "UX Researcher Intern",
-   "url": "https://www.amazon.jobs/en/jobs/10620015/ux-researcher-intern",
-   "flag": ""
-  },
-  {
-   "company": "网易雷火(日常实习)",
-   "srckey": "cn:leihuo",
-   "id": "71368",
-   "title": "游戏海外营销实习生（MMO方向 / 东南亚&欧美）",
-   "url": "https://leihuo.163.com/campus/#/dailyIntern",
-   "flag": ""
-  },
-  {
-   "company": "完美世界(实习)",
-   "srckey": "cn:wanmei",
-   "id": "53400be9-7dee-4297-8304-bdcaee8e4f5b",
-   "title": "内容实习生",
-   "url": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557078227",
+   "title": "UX Research: Intern Opportunities for University Students",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078227",
    "flag": ""
   }
  ],
@@ -38,17 +14,12 @@
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 3
+   "streak": 4
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 3
-  },
-  {
-   "company": "微软",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 3
+   "streak": 4
   }
  ],
  "baseline_added": 0
