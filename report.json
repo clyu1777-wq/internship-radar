@@ -1,25 +1,16 @@
 {
  "date": "2026-12-06",
- "new_jobs": [
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557078228",
-   "title": "UX Engineer: Intern Opportunities for University Students",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
-   "flag": ""
-  }
- ],
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 8
+   "streak": 9
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 8
+   "streak": 9
   }
  ],
  "baseline_added": 0
