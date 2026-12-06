@@ -4,46 +4,22 @@
   {
    "company": "微软",
    "srckey": "ms:pcsx",
-   "id": "1970393557115280",
-   "title": "Research Intern - AI System Architecture Modeling and Performance",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557113289",
-   "title": "Research Intern - AI-Assisted Hardware Design and Security",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557113294",
-   "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557109739",
-   "title": "Research Intern - Mind Gliders",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
-   "flag": "研究岗·常要研究生,正文未抓到"
+   "id": "1970393557078228",
+   "title": "UX Engineer: Intern Opportunities for University Students",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+   "flag": ""
   }
  ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 7
+   "streak": 8
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 7
+   "streak": 8
   }
  ],
  "baseline_added": 0
