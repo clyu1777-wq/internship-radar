@@ -1,16 +1,25 @@
 {
- "date": "2026-12-06",
- "new_jobs": [],
+ "date": "2026-12-07",
+ "new_jobs": [
+  {
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557114605",
+   "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+   "flag": "研究岗·常要研究生,正文未抓到"
+  }
+ ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 9
+   "streak": 10
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 9
+   "streak": 10
   }
  ],
  "baseline_added": 0
