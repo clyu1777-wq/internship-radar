@@ -1,25 +1,41 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "new_jobs": [
   {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557114605",
-   "title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
-   "flag": "研究岗·常要研究生,正文未抓到"
+   "company": "Amazon/AWS",
+   "srckey": "amazon",
+   "id": "10621716",
+   "title": "Software Development Engineer Intern - 2027, Shenzhen",
+   "url": "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen",
+   "flag": ""
+  },
+  {
+   "company": "Amazon/AWS",
+   "srckey": "amazon",
+   "id": "10621714",
+   "title": "Software Development Engineer Intern - 2027, Shanghai",
+   "url": "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai",
+   "flag": ""
+  },
+  {
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7716502165414742277",
+   "title": "游戏国内投放实习生 - 游戏用户增长",
+   "url": "https://jobs.bytedance.com/campus/position/7716502165414742277/detail",
+   "flag": ""
   }
  ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 10
+   "streak": 11
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 10
+   "streak": 11
   }
  ],
  "baseline_added": 0
