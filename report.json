@@ -1,41 +1,16 @@
 {
  "date": "2026-12-08",
- "new_jobs": [
-  {
-   "company": "Amazon/AWS",
-   "srckey": "amazon",
-   "id": "10621716",
-   "title": "Software Development Engineer Intern - 2027, Shenzhen",
-   "url": "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen",
-   "flag": ""
-  },
-  {
-   "company": "Amazon/AWS",
-   "srckey": "amazon",
-   "id": "10621714",
-   "title": "Software Development Engineer Intern - 2027, Shanghai",
-   "url": "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai",
-   "flag": ""
-  },
-  {
-   "company": "字节游戏",
-   "srckey": "cn:bytedance",
-   "id": "7716502165414742277",
-   "title": "游戏国内投放实习生 - 游戏用户增长",
-   "url": "https://jobs.bytedance.com/campus/position/7716502165414742277/detail",
-   "flag": ""
-  }
- ],
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 11
+   "streak": 12
   },
   {
-   "company": "微软游戏(Xbox/动视暴雪)",
+   "company": "微软",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 11
+   "streak": 1
   }
  ],
  "baseline_added": 0

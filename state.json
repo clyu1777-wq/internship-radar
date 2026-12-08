@@ -186,7 +186,7 @@
    "JR2029184",
    "JR2029967"
   ],
-  "fail_streak": 11,
+  "fail_streak": 12,
   "init": true,
   "last_ok": "2026-12-01"
  },
@@ -195,9 +195,9 @@
    "R026892",
    "R027954"
   ],
-  "fail_streak": 11,
+  "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-01"
+  "last_ok": "2026-12-08"
  },
  "ms:pcsx": {
   "ids": [
@@ -308,7 +308,7 @@
    "1970393557114605",
    "1970393557115280"
   ],
-  "fail_streak": 0,
+  "fail_streak": 1,
   "init": true,
   "last_ok": "2026-12-08"
  },
