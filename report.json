@@ -1,19 +1,59 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "new_jobs": [
+  {
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557114581",
+   "title": "Research Intern - Cryptography",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114581",
+   "flag": "研究岗·常要研究生,正文未抓到"
+  },
+  {
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557114189",
+   "title": "Product Design INTERN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114189",
+   "flag": ""
+  },
+  {
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557114188",
+   "title": "UX Research INTERN",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114188",
+   "flag": "研究岗·常要研究生,正文未抓到"
+  },
   {
    "company": "网易雷火(日常实习)",
    "srckey": "cn:leihuo",
-   "id": "80418",
-   "title": "无限大内容营销实习生（AI方向）",
+   "id": "80447",
+   "title": "无限大游戏营销视觉创意实习生（平面视觉方向）",
    "url": "https://leihuo.163.com/campus/#/dailyIntern",
    "flag": ""
   },
   {
    "company": "网易雷火(日常实习)",
    "srckey": "cn:leihuo",
-   "id": "80419",
-   "title": "无限大社区素材实习生（AI方向）",
+   "id": "80445",
+   "title": "海外内容创意实习生（二次元脚本/矩阵向）",
+   "url": "https://leihuo.163.com/campus/#/dailyIntern",
+   "flag": ""
+  },
+  {
+   "company": "网易雷火(日常实习)",
+   "srckey": "cn:leihuo",
+   "id": "80444",
+   "title": "海外英文社区运营（EN Community Specialist）",
+   "url": "https://leihuo.163.com/campus/#/dailyIntern",
+   "flag": ""
+  },
+  {
+   "company": "网易雷火(日常实习)",
+   "srckey": "cn:leihuo",
+   "id": "56395",
+   "title": "游戏运营策划实习生（天谕）",
    "url": "https://leihuo.163.com/campus/#/dailyIntern",
    "flag": ""
   }
@@ -22,17 +62,12 @@
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 15
+   "streak": 16
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 3
-  },
-  {
-   "company": "微软",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 2
+   "streak": 4
   }
  ],
  "baseline_added": 0
