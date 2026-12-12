@@ -1,30 +1,30 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "new_jobs": [
   {
-   "company": "库洛游戏",
-   "srckey": "cn:kuro",
-   "id": "7717879923054463295",
-   "title": "战双-战斗PM（怪物向）",
-   "url": "https://kurogame.jobs.feishu.cn/campus/position/7717879923054463295/detail",
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7715300662301313333",
+   "title": "产品实习生（抖音造世界方向） - 抖音社交与互动",
+   "url": "https://jobs.bytedance.com/campus/position/7715300662301313333/detail",
    "flag": ""
   }
  ],
  "failures": [
   {
    "company": "NVIDIA",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 17
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "streak": 18
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 5
+   "error": "Expecting value: line 1 column 1 (char 0)",
+   "streak": 6
   },
   {
    "company": "微软",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 2
   }
  ],
  "baseline_added": 0
