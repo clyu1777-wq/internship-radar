@@ -1,21 +1,28 @@
 {
- "date": "2026-12-13",
- "new_jobs": [],
+ "date": "2026-12-14",
+ "new_jobs": [
+  {
+   "company": "微软游戏(Xbox/动视暴雪)",
+   "srckey": "wd:xboxgaming",
+   "id": "R028072",
+   "title": "Activision 2027 Summer Internships - UI/UX Tech Design",
+   "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072",
+   "flag": ""
+  },
+  {
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557136624",
+   "title": "Research Intern - OneDrive and SharePoint",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
+   "flag": "研究岗·常要研究生,正文未抓到"
+  }
+ ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 19
-  },
-  {
-   "company": "微软游戏(Xbox/动视暴雪)",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 7
-  },
-  {
-   "company": "微软",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 3
+   "streak": 20
   }
  ],
  "baseline_added": 0
