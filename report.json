@@ -1,31 +1,44 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "new_jobs": [
   {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557132052",
-   "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
-   "flag": "研究岗·常要研究生,正文未抓到"
+   "company": "Snowflake",
+   "srckey": "snowflake",
+   "id": "db558c7e-913d-4df2-8f19-56b67945bb52",
+   "title": "Applied AI Intern - Warsaw 2027",
+   "url": "https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9",
+   "flag": ""
   },
   {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557132215",
-   "title": "Research Intern - Quantum Error Correction",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132215",
-   "flag": "研究岗·常要研究生,正文未抓到"
+   "company": "库洛游戏",
+   "srckey": "cn:kuro",
+   "id": "7719370251896441115",
+   "title": "鸣潮- TA（演出特效与材质方向）",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7719370251896441115/detail",
+   "flag": ""
+  },
+  {
+   "company": "莉莉丝",
+   "srckey": "cn:lilith",
+   "id": "7719134067178129700",
+   "title": "海外游戏媒体及创作者关系负责人",
+   "url": "https://lilithgames.jobs.feishu.cn/career/position/7719134067178129700/detail",
+   "flag": ""
   }
  ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 21
+   "streak": 22
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 2
+  },
+  {
+   "company": "微软",
    "error": "HTTP Error 429: Too Many Requests",
    "streak": 1
   }
