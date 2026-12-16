@@ -1,36 +1,12 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "new_jobs": [
   {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557138831",
-   "title": "Research Intern - AI GPU Optimization for Inference",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557132582",
-   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "字节游戏",
-   "srckey": "cn:bytedance",
-   "id": "7719814691252357381",
-   "title": "开放平台（游戏方向）运营实习生 - TikTok产品",
-   "url": "https://jobs.bytedance.com/campus/position/7719814691252357381/detail",
-   "flag": ""
-  },
-  {
-   "company": "字节游戏",
-   "srckey": "cn:bytedance",
-   "id": "7719389678550862133",
-   "title": "AI虚拟现实制作实习生 - PICO",
-   "url": "https://jobs.bytedance.com/campus/position/7719389678550862133/detail",
+   "company": "Anduril",
+   "srckey": "gh:anduril",
+   "id": "5275839007",
+   "title": "2027 Software Engineer Intern - Connected Warfare",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007",
    "flag": ""
   }
  ],
@@ -38,12 +14,12 @@
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 24
+   "streak": 25
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 4
+   "streak": 5
   }
  ],
  "baseline_added": 0
