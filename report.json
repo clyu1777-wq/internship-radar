@@ -4,62 +4,46 @@
   {
    "company": "微软",
    "srckey": "ms:pcsx",
-   "id": "1970393557114913",
-   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "id": "1970393557138831",
+   "title": "Research Intern - AI GPU Optimization for Inference",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831",
+   "flag": "研究岗·常要研究生,正文未抓到"
+  },
+  {
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557132582",
+   "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+   "flag": "研究岗·常要研究生,正文未抓到"
+  },
+  {
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7719814691252357381",
+   "title": "开放平台（游戏方向）运营实习生 - TikTok产品",
+   "url": "https://jobs.bytedance.com/campus/position/7719814691252357381/detail",
    "flag": ""
   },
   {
-   "company": "Roblox",
-   "srckey": "roblox",
-   "id": "8435831",
-   "title": "[2027] Engine Software Engineer, Early Career",
-   "url": "https://careers.roblox.com/jobs/8435831",
-   "flag": "资格未核实(正文未抓到)"
-  },
-  {
-   "company": "Roblox",
-   "srckey": "roblox",
-   "id": "8430269",
-   "title": "[2027] Frontend Software Engineer, Early Career",
-   "url": "https://careers.roblox.com/jobs/8430269",
-   "flag": "资格未核实(正文未抓到)"
-  },
-  {
-   "company": "Roblox",
-   "srckey": "roblox",
-   "id": "8486186",
-   "title": "[2027] Machine Learning Engineer, Early Career",
-   "url": "https://careers.roblox.com/jobs/8486186",
-   "flag": "资格未核实(正文未抓到)"
-  },
-  {
-   "company": "Roblox",
-   "srckey": "roblox",
-   "id": "8431693",
-   "title": "[2027] Security Software Engineer, Early Career",
-   "url": "https://careers.roblox.com/jobs/8431693",
-   "flag": "资格未核实(正文未抓到)"
-  },
-  {
-   "company": "Roblox",
-   "srckey": "roblox",
-   "id": "8435829",
-   "title": "[2027] Software Engineer, Rendering - Early Career",
-   "url": "https://careers.roblox.com/jobs/8435829",
-   "flag": "资格未核实(正文未抓到)"
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7719389678550862133",
+   "title": "AI虚拟现实制作实习生 - PICO",
+   "url": "https://jobs.bytedance.com/campus/position/7719389678550862133/detail",
+   "flag": ""
   }
  ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 23
+   "streak": 24
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 3
+   "streak": 4
   }
  ],
  "baseline_added": 0
