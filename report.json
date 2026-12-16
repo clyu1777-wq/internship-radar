@@ -1,46 +1,65 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "new_jobs": [
   {
-   "company": "Snowflake",
-   "srckey": "snowflake",
-   "id": "db558c7e-913d-4df2-8f19-56b67945bb52",
-   "title": "Applied AI Intern - Warsaw 2027",
-   "url": "https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9",
+   "company": "微软",
+   "srckey": "ms:pcsx",
+   "id": "1970393557114913",
+   "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
    "flag": ""
   },
   {
-   "company": "库洛游戏",
-   "srckey": "cn:kuro",
-   "id": "7719370251896441115",
-   "title": "鸣潮- TA（演出特效与材质方向）",
-   "url": "https://kurogame.jobs.feishu.cn/campus/position/7719370251896441115/detail",
-   "flag": ""
+   "company": "Roblox",
+   "srckey": "roblox",
+   "id": "8435831",
+   "title": "[2027] Engine Software Engineer, Early Career",
+   "url": "https://careers.roblox.com/jobs/8435831",
+   "flag": "资格未核实(正文未抓到)"
   },
   {
-   "company": "莉莉丝",
-   "srckey": "cn:lilith",
-   "id": "7719134067178129700",
-   "title": "海外游戏媒体及创作者关系负责人",
-   "url": "https://lilithgames.jobs.feishu.cn/career/position/7719134067178129700/detail",
-   "flag": ""
+   "company": "Roblox",
+   "srckey": "roblox",
+   "id": "8430269",
+   "title": "[2027] Frontend Software Engineer, Early Career",
+   "url": "https://careers.roblox.com/jobs/8430269",
+   "flag": "资格未核实(正文未抓到)"
+  },
+  {
+   "company": "Roblox",
+   "srckey": "roblox",
+   "id": "8486186",
+   "title": "[2027] Machine Learning Engineer, Early Career",
+   "url": "https://careers.roblox.com/jobs/8486186",
+   "flag": "资格未核实(正文未抓到)"
+  },
+  {
+   "company": "Roblox",
+   "srckey": "roblox",
+   "id": "8431693",
+   "title": "[2027] Security Software Engineer, Early Career",
+   "url": "https://careers.roblox.com/jobs/8431693",
+   "flag": "资格未核实(正文未抓到)"
+  },
+  {
+   "company": "Roblox",
+   "srckey": "roblox",
+   "id": "8435829",
+   "title": "[2027] Software Engineer, Rendering - Early Career",
+   "url": "https://careers.roblox.com/jobs/8435829",
+   "flag": "资格未核实(正文未抓到)"
   }
  ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 22
+   "streak": 23
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 2
-  },
-  {
-   "company": "微软",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 3
   }
  ],
  "baseline_added": 0

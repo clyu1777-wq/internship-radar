@@ -23,7 +23,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:rsgur": {
   "ids": [
@@ -31,13 +31,13 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:bungie": {
   "ids": [],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:scaleai": {
   "ids": [
@@ -46,13 +46,13 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:twitch": {
   "ids": [],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:hasbro": {
   "ids": [
@@ -60,7 +60,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:databricks": {
   "ids": [
@@ -69,7 +69,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:sie": {
   "ids": [
@@ -77,13 +77,13 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:taketwo": {
   "ids": [],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:anduril": {
   "ids": [
@@ -108,7 +108,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "gh:c3": {
   "ids": [
@@ -118,7 +118,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "lever:palantir": {
   "ids": [
@@ -136,7 +136,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "ashby:netic": {
   "ids": [
@@ -147,7 +147,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "ashby:openai": {
   "ids": [
@@ -157,13 +157,13 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "ashby:decagon": {
   "ids": [],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "wd:nvidia": {
   "ids": [
@@ -186,7 +186,7 @@
    "JR2029184",
    "JR2029967"
   ],
-  "fail_streak": 22,
+  "fail_streak": 23,
   "init": true,
   "last_ok": "2026-12-01"
  },
@@ -196,7 +196,7 @@
    "R027954",
    "R028072"
   ],
-  "fail_streak": 2,
+  "fail_streak": 3,
   "init": true,
   "last_ok": "2026-12-14"
  },
@@ -310,14 +310,15 @@
    "1970393557114189",
    "1970393557114581",
    "1970393557114605",
+   "1970393557114913",
    "1970393557115280",
    "1970393557132052",
    "1970393557132215",
    "1970393557136624"
   ],
-  "fail_streak": 1,
+  "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-14"
+  "last_ok": "2026-12-16"
  },
  "ea:rss": {
   "ids": [
@@ -325,7 +326,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "riot": {
   "ids": [
@@ -336,7 +337,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "amazon": {
   "ids": [
@@ -389,7 +390,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "apple": {
   "ids": [
@@ -402,7 +403,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "snowflake": {
   "ids": [
@@ -425,7 +426,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "roblox": {
   "ids": [
@@ -434,11 +435,16 @@
    "8143981",
    "8143982",
    "8143984",
-   "8386080"
+   "8386080",
+   "8430269",
+   "8431693",
+   "8435829",
+   "8435831",
+   "8486186"
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "google": {
   "ids": [
@@ -466,7 +472,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:tencent": {
   "ids": [
@@ -635,7 +641,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:mihoyo": {
   "ids": [
@@ -802,7 +808,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:163huyu": {
   "ids": [
@@ -837,7 +843,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:leihuo": {
   "ids": [
@@ -998,7 +1004,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:kuro": {
   "ids": [
@@ -1179,7 +1185,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:bytedance": {
   "ids": [
@@ -1378,7 +1384,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:zhipu": {
   "ids": [
@@ -1429,7 +1435,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:lilith": {
   "ids": [
@@ -1469,7 +1475,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:lingxi": {
   "ids": [
@@ -1516,7 +1522,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:hypergryph": {
   "ids": [
@@ -1542,7 +1548,7 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  },
  "cn:wanmei": {
   "ids": [
@@ -1574,6 +1580,6 @@
   ],
   "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-15"
+  "last_ok": "2026-12-16"
  }
 }
