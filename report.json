@@ -1,30 +1,21 @@
 {
- "date": "2026-12-17",
- "new_jobs": [
-  {
-   "company": "网易雷火(日常实习)",
-   "srckey": "cn:leihuo",
-   "id": "71971",
-   "title": "游戏关卡策划实习生（诡影藏锋）",
-   "url": "https://leihuo.163.com/campus/#/dailyIntern",
-   "flag": ""
-  }
- ],
+ "date": "2026-12-18",
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 26
+   "streak": 27
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 6
+   "streak": 7
   },
   {
    "company": "微软",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 2
   }
  ],
  "baseline_added": 0
