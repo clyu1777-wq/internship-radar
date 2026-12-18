@@ -187,7 +187,7 @@
    "JR2029184",
    "JR2029967"
   ],
-  "fail_streak": 27,
+  "fail_streak": 28,
   "init": true,
   "last_ok": "2026-12-01"
  },
@@ -197,7 +197,7 @@
    "R027954",
    "R028072"
   ],
-  "fail_streak": 7,
+  "fail_streak": 8,
   "init": true,
   "last_ok": "2026-12-14"
  },
@@ -319,7 +319,7 @@
    "1970393557136624",
    "1970393557138831"
   ],
-  "fail_streak": 2,
+  "fail_streak": 3,
   "init": true,
   "last_ok": "2026-12-17"
  },
