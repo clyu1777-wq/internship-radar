@@ -1,21 +1,25 @@
 {
  "date": "2026-12-18",
- "new_jobs": [],
+ "new_jobs": [
+  {
+   "company": "库洛游戏",
+   "srckey": "cn:kuro",
+   "id": "7602574266694289673",
+   "title": "不完全燃烧-客户端开发负责人",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7602574266694289673/detail",
+   "flag": ""
+  }
+ ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 28
+   "streak": 29
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 8
-  },
-  {
-   "company": "微软",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 3
+   "streak": 9
   }
  ],
  "baseline_added": 0
