@@ -2,24 +2,24 @@
  "date": "2026-12-19",
  "new_jobs": [
   {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557139312",
-   "title": "Research Intern - Efficient AI",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
-   "flag": "研究岗·常要研究生,正文未抓到"
+   "company": "微软游戏(Xbox/动视暴雪)",
+   "srckey": "wd:xboxgaming",
+   "id": "R028404",
+   "title": "2027 Summer Co-Ops - Software Development - Demonware (Vancouver)",
+   "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404",
+   "flag": ""
   }
  ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 31
+   "streak": 32
   },
   {
-   "company": "微软游戏(Xbox/动视暴雪)",
+   "company": "微软",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 11
+   "streak": 1
   }
  ],
  "baseline_added": 0
