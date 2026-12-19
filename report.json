@@ -1,23 +1,14 @@
 {
  "date": "2026-12-19",
- "new_jobs": [
-  {
-   "company": "微软游戏(Xbox/动视暴雪)",
-   "srckey": "wd:xboxgaming",
-   "id": "R028404",
-   "title": "2027 Summer Co-Ops - Software Development - Demonware (Vancouver)",
-   "url": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404",
-   "flag": ""
-  }
- ],
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 32
+   "streak": 33
   },
   {
-   "company": "微软",
+   "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
    "streak": 1
   }
