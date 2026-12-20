@@ -1,25 +1,16 @@
 {
  "date": "2026-12-20",
- "new_jobs": [
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557140508",
-   "title": "Research Intern - AI Systems Architecture & Codesign",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  }
- ],
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 35
+   "streak": 36
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 3
+   "streak": 4
   }
  ],
  "baseline_added": 0
