@@ -4,57 +4,9 @@
   {
    "company": "微软",
    "srckey": "ms:pcsx",
-   "id": "1970393557138158",
-   "title": "Applied Scientist Intern - Conversational Agents",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138158",
-   "flag": ""
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557138162",
-   "title": "Applied Scientist Intern - Robust Multi-Person Detection",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138162",
-   "flag": ""
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557138179",
-   "title": "Applied Scientist Intern - Spoken-Language Text Generation",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138179",
-   "flag": ""
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557138795",
-   "title": "Software Engineering INTERN",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138795",
-   "flag": ""
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557138802",
-   "title": "Applied Scientist Intern - AI Agent Safety",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138802",
-   "flag": ""
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557138809",
-   "title": "Research Intern - AI Agents, LLM Efficiency & GPU Optimization",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138809",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557139610",
-   "title": "Cambridge Research Intern - Systems for efficient LLM inference",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557139610",
+   "id": "1970393557140508",
+   "title": "Research Intern - AI Systems Architecture & Codesign",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
    "flag": "研究岗·常要研究生,正文未抓到"
   }
  ],
@@ -62,12 +14,12 @@
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 34
+   "streak": 35
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 2
+   "streak": 3
   }
  ],
  "baseline_added": 0
