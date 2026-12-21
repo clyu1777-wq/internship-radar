@@ -1,16 +1,113 @@
 {
  "date": "2026-12-21",
- "new_jobs": [],
+ "new_jobs": [
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9970",
+   "title": "【28届早鸟专项】游戏客户端开发实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9970",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9977",
+   "title": "【28届早鸟专项】游戏运维开发实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9977",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9976",
+   "title": "【28届早鸟专项】游戏服务器开发实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9976",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9974",
+   "title": "【28届早鸟专项】游戏测试开发实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9974",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9973",
+   "title": "【28届早鸟专项】游戏测试工程师实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9973",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9972",
+   "title": "【28届早鸟专项】游戏构建开发实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9972",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9971",
+   "title": "【28届早鸟专项】游戏客户端工具开发实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9971",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9969",
+   "title": "【28届早鸟专项】游戏引擎开发实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9969",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "9968",
+   "title": "【28届早鸟专项】游戏渲染开发实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/9968",
+   "flag": ""
+  },
+  {
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7721611010151221557",
+   "title": "游戏编辑器Agent实习生 - 抖音直播",
+   "url": "https://jobs.bytedance.com/campus/position/7721611010151221557/detail",
+   "flag": ""
+  },
+  {
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7721627608807885061",
+   "title": "视频生成与编辑算法实习生 - TikTok直播",
+   "url": "https://jobs.bytedance.com/campus/position/7721627608807885061/detail",
+   "flag": ""
+  },
+  {
+   "company": "完美世界(实习)",
+   "srckey": "cn:wanmei",
+   "id": "0b7655f8-4818-4a4a-ae07-506af1cf62ab",
+   "title": "日语翻译实习生（日常实习）",
+   "url": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
+   "flag": ""
+  }
+ ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 39
+   "streak": 40
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 2
   }
  ],
  "baseline_added": 0
