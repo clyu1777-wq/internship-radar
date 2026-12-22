@@ -1,41 +1,16 @@
 {
- "date": "2026-12-22",
- "new_jobs": [
-  {
-   "company": "米哈游(校招)",
-   "srckey": "cn:mihoyo",
-   "id": "9993",
-   "title": "AI全栈开发工程师实习生（AI画布）",
-   "url": "https://jobs.mihoyo.com/#/campus/position/9993",
-   "flag": ""
-  },
-  {
-   "company": "库洛游戏",
-   "srckey": "cn:kuro",
-   "id": "7722067528172636454",
-   "title": "SUN - 游戏UI开发",
-   "url": "https://kurogame.jobs.feishu.cn/campus/position/7722067528172636454/detail",
-   "flag": ""
-  },
-  {
-   "company": "库洛游戏",
-   "srckey": "cn:kuro",
-   "id": "7645216803296250131",
-   "title": "SUN-演出编导（风格化）",
-   "url": "https://kurogame.jobs.feishu.cn/campus/position/7645216803296250131/detail",
-   "flag": ""
-  }
- ],
+ "date": "2026-12-23",
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 42
+   "streak": 43
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 4
+   "streak": 5
   }
  ],
  "baseline_added": 0
