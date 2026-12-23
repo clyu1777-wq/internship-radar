@@ -1,54 +1,16 @@
 {
- "date": "2026-12-23",
- "new_jobs": [
-  {
-   "company": "米哈游(校招)",
-   "srckey": "cn:mihoyo",
-   "id": "10004",
-   "title": "游戏社区产品实习生（AI方向）",
-   "url": "https://jobs.mihoyo.com/#/campus/position/10004",
-   "flag": ""
-  },
-  {
-   "company": "库洛游戏",
-   "srckey": "cn:kuro",
-   "id": "7484192275364120858",
-   "title": "营销中心-二维演出",
-   "url": "https://kurogame.jobs.feishu.cn/campus/position/7484192275364120858/detail",
-   "flag": ""
-  },
-  {
-   "company": "莉莉丝",
-   "srckey": "cn:lilith",
-   "id": "7638574444953225498",
-   "title": "用户增长负责人（欧美 SLG 新品）",
-   "url": "https://lilithgames.jobs.feishu.cn/career/position/7638574444953225498/detail",
-   "flag": ""
-  },
-  {
-   "company": "完美世界(实习)",
-   "srckey": "cn:wanmei",
-   "id": "b1cb557f-34aa-4d3d-a3ea-ea16f5375512",
-   "title": "unity特效实习生（诛仙手游）",
-   "url": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
-   "flag": ""
-  }
- ],
+ "date": "2026-12-24",
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 45
-  },
-  {
-   "company": "微软游戏(Xbox/动视暴雪)",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 7
+   "streak": 46
   },
   {
    "company": "微软",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 2
+   "streak": 3
   }
  ],
  "baseline_added": 0
