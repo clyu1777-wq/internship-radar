@@ -1,16 +1,30 @@
 {
  "date": "2026-12-23",
- "new_jobs": [],
+ "new_jobs": [
+  {
+   "company": "完美世界(实习)",
+   "srckey": "cn:wanmei",
+   "id": "27568b13-e1d7-4abe-b67f-5f6e2e8c5591",
+   "title": "游戏UI实习生（诛仙手游）",
+   "url": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
+   "flag": ""
+  }
+ ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 43
+   "streak": 44
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 5
+   "streak": 6
+  },
+  {
+   "company": "微软",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 1
   }
  ],
  "baseline_added": 0

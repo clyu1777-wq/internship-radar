@@ -187,7 +187,7 @@
    "JR2029184",
    "JR2029967"
   ],
-  "fail_streak": 43,
+  "fail_streak": 44,
   "init": true,
   "last_ok": "2026-12-01"
  },
@@ -198,7 +198,7 @@
    "R028072",
    "R028404"
   ],
-  "fail_streak": 5,
+  "fail_streak": 6,
   "init": true,
   "last_ok": "2026-12-21"
  },
@@ -330,7 +330,7 @@
    "1970393557139610",
    "1970393557140508"
   ],
-  "fail_streak": 0,
+  "fail_streak": 1,
   "init": true,
   "last_ok": "2026-12-23"
  },
@@ -1586,6 +1586,7 @@
   "ids": [
    "04477db4-aab8-4ac9-80c6-a949e5bfc0a9",
    "0b7655f8-4818-4a4a-ae07-506af1cf62ab",
+   "27568b13-e1d7-4abe-b67f-5f6e2e8c5591",
    "42d5fca8-8dd9-4f8e-8eab-e90457e7bbf9",
    "434b2204-6de4-4a26-befa-63352a503abe",
    "45fb1238-9692-42be-a3f6-12e67c415344",
