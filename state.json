@@ -187,7 +187,7 @@
    "JR2029184",
    "JR2029967"
   ],
-  "fail_streak": 46,
+  "fail_streak": 47,
   "init": true,
   "last_ok": "2026-12-01"
  },
@@ -198,7 +198,7 @@
    "R028072",
    "R028404"
   ],
-  "fail_streak": 0,
+  "fail_streak": 1,
   "init": true,
   "last_ok": "2026-12-24"
  },
@@ -328,11 +328,12 @@
    "1970393557138831",
    "1970393557139312",
    "1970393557139610",
+   "1970393557140133",
    "1970393557140508"
   ],
-  "fail_streak": 3,
+  "fail_streak": 0,
   "init": true,
-  "last_ok": "2026-12-23"
+  "last_ok": "2026-12-24"
  },
  "ea:rss": {
   "ids": [
@@ -1609,6 +1610,7 @@
    "a9ea7953-7b8b-41fe-8c2c-9f8aeb6ba4fe",
    "b1cb557f-34aa-4d3d-a3ea-ea16f5375512",
    "bcbf3867-7969-4327-91b1-0bb1ebbab5fe",
+   "caeb6834-224b-409a-abb3-15ce9d4bb0f6",
    "cfd9ca04-ab30-46e5-8caf-3138d5c8a5a4",
    "cfdbc273-193c-4347-82c4-dce4c17ac7c2",
    "de4024ee-95cf-46ed-aada-f7fb2c91b378",

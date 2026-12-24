@@ -280,33 +280,83 @@
   "new": false
  },
  {
-  "uid": "wd:xboxgaming:R028404",
-  "co": "微软游戏(Xbox/动视暴雪)",
-  "t": "2027 Summer Co-Ops - Software Development - Demonware (Vancouver)",
-  "u": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Software-Development---Demonware--Vancouver-_R028404",
-  "cat": "软件",
+  "uid": "ms:pcsx:1970393557039243",
+  "co": "微软",
+  "t": "Research Intern - Agentic Graph Learning",
+  "u": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
+  "cat": "AI",
   "suit": false,
-  "flag": "",
+  "flag": "研究岗·常要研究生,正文未抓到",
   "new": true
  },
  {
-  "uid": "wd:xboxgaming:R028072",
-  "co": "微软游戏(Xbox/动视暴雪)",
-  "t": "Activision 2027 Summer Internships - UI/UX Tech Design",
-  "u": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Middleton/Activision-2027-Summer-Internships---UI--UX-Tech-Design_R028072",
+  "uid": "ms:pcsx:1970393557140133",
+  "co": "微软",
+  "t": "Applied Scientist Intern - Multi-Person Tracking",
+  "u": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
   "cat": "边缘",
   "suit": false,
   "flag": "",
   "new": true
  },
  {
-  "uid": "wd:xboxgaming:R026892",
-  "co": "微软游戏(Xbox/动视暴雪)",
-  "t": "2026 Fall Co-Ops - Software Development - Demonware (Shanghai)",
-  "u": "https://xboxgaming.wd1.myworkdayjobs.com/en-US/External/job/Shanghai---Activision---Lingshi-RD/Software-Development-Intern_R026892",
-  "cat": "软件",
+  "uid": "ms:pcsx:1970393557070079",
+  "co": "微软",
+  "t": "Research Intern - Next-Generation AI Agents",
+  "u": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
+  "cat": "AI",
   "suit": false,
-  "flag": "",
+  "flag": "研究岗·常要研究生,正文未抓到",
+  "new": true
+ },
+ {
+  "uid": "ms:pcsx:1970393557053016",
+  "co": "微软",
+  "t": "Research Intern - Speech Processing",
+  "u": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
+  "cat": "AI",
+  "suit": false,
+  "flag": "研究岗·常要研究生,正文未抓到",
+  "new": true
+ },
+ {
+  "uid": "ms:pcsx:1970393557053024",
+  "co": "微软",
+  "t": "Research Intern - Coding Agents & Post-Training Optimization",
+  "u": "https://apply.careers.microsoft.com/careers/job/1970393557053024",
+  "cat": "AI",
+  "suit": false,
+  "flag": "研究岗·常要研究生,正文未抓到",
+  "new": true
+ },
+ {
+  "uid": "ms:pcsx:1970393557045963",
+  "co": "微软",
+  "t": "Research Intern - Algorithms Group: Theory",
+  "u": "https://apply.careers.microsoft.com/careers/job/1970393557045963",
+  "cat": "AI",
+  "suit": false,
+  "flag": "研究岗·常要研究生,正文未抓到",
+  "new": true
+ },
+ {
+  "uid": "ms:pcsx:1970393557049981",
+  "co": "微软",
+  "t": "Research Intern - Machine Learning and Optimization - Redmond",
+  "u": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
+  "cat": "AI",
+  "suit": false,
+  "flag": "研究岗·常要研究生,正文未抓到",
+  "new": true
+ },
+ {
+  "uid": "ms:pcsx:1970393557054069",
+  "co": "微软",
+  "t": "Research Intern - Research in Software Engineering, ML Systems, Agents",
+  "u": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+  "cat": "AI",
+  "suit": false,
+  "flag": "研究岗·常要研究生,正文未抓到",
   "new": true
  },
  {
@@ -3260,6 +3310,36 @@
   "new": false
  },
  {
+  "uid": "cn:leihuo:80444",
+  "co": "网易雷火(日常实习)",
+  "t": "海外英文社区运营（EN Community Specialist）",
+  "u": "https://leihuo.163.com/campus/#/dailyIntern",
+  "cat": "运营",
+  "suit": true,
+  "flag": "",
+  "new": false
+ },
+ {
+  "uid": "cn:leihuo:80445",
+  "co": "网易雷火(日常实习)",
+  "t": "海外内容创意实习生（二次元脚本/矩阵向）",
+  "u": "https://leihuo.163.com/campus/#/dailyIntern",
+  "cat": "边缘",
+  "suit": false,
+  "flag": "",
+  "new": false
+ },
+ {
+  "uid": "cn:leihuo:80447",
+  "co": "网易雷火(日常实习)",
+  "t": "无限大游戏营销视觉创意实习生（平面视觉方向）",
+  "u": "https://leihuo.163.com/campus/#/dailyIntern",
+  "cat": "边缘",
+  "suit": false,
+  "flag": "",
+  "new": false
+ },
+ {
   "uid": "cn:leihuo:56088",
   "co": "网易雷火(日常实习)",
   "t": "项目管理实习生",
@@ -3306,36 +3386,6 @@
   "u": "https://leihuo.163.com/campus/#/dailyIntern",
   "cat": "软件",
   "suit": false,
-  "flag": "",
-  "new": false
- },
- {
-  "uid": "cn:leihuo:80447",
-  "co": "网易雷火(日常实习)",
-  "t": "无限大游戏营销视觉创意实习生（平面视觉方向）",
-  "u": "https://leihuo.163.com/campus/#/dailyIntern",
-  "cat": "边缘",
-  "suit": false,
-  "flag": "",
-  "new": false
- },
- {
-  "uid": "cn:leihuo:80445",
-  "co": "网易雷火(日常实习)",
-  "t": "海外内容创意实习生（二次元脚本/矩阵向）",
-  "u": "https://leihuo.163.com/campus/#/dailyIntern",
-  "cat": "边缘",
-  "suit": false,
-  "flag": "",
-  "new": false
- },
- {
-  "uid": "cn:leihuo:80444",
-  "co": "网易雷火(日常实习)",
-  "t": "海外英文社区运营（EN Community Specialist）",
-  "u": "https://leihuo.163.com/campus/#/dailyIntern",
-  "cat": "运营",
-  "suit": true,
   "flag": "",
   "new": false
  },
@@ -4570,16 +4620,6 @@
   "new": false
  },
  {
-  "uid": "cn:kuro:7564261660753447209",
-  "co": "库洛游戏",
-  "t": "战双-UI动效",
-  "u": "https://kurogame.jobs.feishu.cn/campus/position/7564261660753447209/detail",
-  "cat": "边缘",
-  "suit": false,
-  "flag": "",
-  "new": false
- },
- {
   "uid": "cn:kuro:7562084669072640292",
   "co": "库洛游戏",
   "t": "不完全燃烧-测试工程师（外编）",
@@ -4874,16 +4914,6 @@
   "co": "库洛游戏",
   "t": "战双-3D动作（战斗方向）",
   "u": "https://kurogame.jobs.feishu.cn/campus/position/7484179918642710838/detail",
-  "cat": "边缘",
-  "suit": false,
-  "flag": "",
-  "new": false
- },
- {
-  "uid": "cn:kuro:7484179918642448694",
-  "co": "库洛游戏",
-  "t": "战双-3D角色模型",
-  "u": "https://kurogame.jobs.feishu.cn/campus/position/7484179918642448694/detail",
   "cat": "边缘",
   "suit": false,
   "flag": "",
@@ -5620,16 +5650,6 @@
   "new": false
  },
  {
-  "uid": "cn:bytedance:7711675560973027589",
-  "co": "字节游戏",
-  "t": "营收运营实习生 - 抖音直播",
-  "u": "https://jobs.bytedance.com/campus/position/7711675560973027589/detail",
-  "cat": "运营",
-  "suit": true,
-  "flag": "",
-  "new": false
- },
- {
   "uid": "cn:bytedance:7588095788091197749",
   "co": "字节游戏",
   "t": "后端开发实习生 - 抖音直播",
@@ -5656,6 +5676,16 @@
   "u": "https://jobs.bytedance.com/campus/position/7381462930736908570/detail",
   "cat": "软件",
   "suit": false,
+  "flag": "",
+  "new": false
+ },
+ {
+  "uid": "cn:bytedance:7711675560973027589",
+  "co": "字节游戏",
+  "t": "营收运营实习生 - 抖音直播",
+  "u": "https://jobs.bytedance.com/campus/position/7711675560973027589/detail",
+  "cat": "运营",
+  "suit": true,
   "flag": "",
   "new": false
  },
@@ -5750,22 +5780,22 @@
   "new": false
  },
  {
-  "uid": "cn:bytedance:7660422245021780229",
-  "co": "字节游戏",
-  "t": "渲染引擎研发实习生-引擎工具",
-  "u": "https://jobs.bytedance.com/campus/position/7660422245021780229/detail",
-  "cat": "软件",
-  "suit": false,
-  "flag": "",
-  "new": false
- },
- {
   "uid": "cn:bytedance:7462953337815124242",
   "co": "字节游戏",
   "t": "多模态算法实习生-抖音直播",
   "u": "https://jobs.bytedance.com/campus/position/7462953337815124242/detail",
   "cat": "AI",
   "suit": true,
+  "flag": "",
+  "new": true
+ },
+ {
+  "uid": "cn:bytedance:7686420231186729269",
+  "co": "字节游戏",
+  "t": "特效研发（SDK开发方向）实习生 - TikTok智能创作",
+  "u": "https://jobs.bytedance.com/campus/position/7686420231186729269/detail",
+  "cat": "软件",
+  "suit": false,
   "flag": "",
   "new": true
  },
@@ -5778,16 +5808,6 @@
   "suit": true,
   "flag": "",
   "new": false
- },
- {
-  "uid": "cn:bytedance:7686420231186729269",
-  "co": "字节游戏",
-  "t": "特效研发（SDK开发方向）实习生 - TikTok智能创作",
-  "u": "https://jobs.bytedance.com/campus/position/7686420231186729269/detail",
-  "cat": "软件",
-  "suit": false,
-  "flag": "",
-  "new": true
  },
  {
   "uid": "cn:bytedance:7694957270195095861",
@@ -5900,20 +5920,20 @@
   "new": false
  },
  {
-  "uid": "cn:bytedance:7652275704996940037",
+  "uid": "cn:bytedance:7540273333930756359",
   "co": "字节游戏",
-  "t": "项目管理（AI）实习生 - 隐私和数据保护办公室",
-  "u": "https://jobs.bytedance.com/campus/position/7652275704996940037/detail",
+  "t": "多模态Agent算法实习生-Seed",
+  "u": "https://jobs.bytedance.com/campus/position/7540273333930756359/detail",
   "cat": "AI",
   "suit": true,
   "flag": "",
   "new": false
  },
  {
-  "uid": "cn:bytedance:7540273333930756359",
+  "uid": "cn:bytedance:7652275704996940037",
   "co": "字节游戏",
-  "t": "多模态Agent算法实习生-Seed",
-  "u": "https://jobs.bytedance.com/campus/position/7540273333930756359/detail",
+  "t": "项目管理（AI）实习生 - 隐私和数据保护办公室",
+  "u": "https://jobs.bytedance.com/campus/position/7652275704996940037/detail",
   "cat": "AI",
   "suit": true,
   "flag": "",
@@ -6010,6 +6030,16 @@
   "new": false
  },
  {
+  "uid": "cn:bytedance:7680764226151844149",
+  "co": "字节游戏",
+  "t": "后端开发（公会方向）实习生 - TikTok直播",
+  "u": "https://jobs.bytedance.com/campus/position/7680764226151844149/detail",
+  "cat": "软件",
+  "suit": false,
+  "flag": "",
+  "new": false
+ },
+ {
   "uid": "cn:bytedance:7622213631354194229",
   "co": "字节游戏",
   "t": "多模态与世界模型算法实习生-Seed大模型人才实习",
@@ -6026,16 +6056,6 @@
   "u": "https://jobs.bytedance.com/campus/position/7622213472429459717/detail",
   "cat": "AI",
   "suit": true,
-  "flag": "",
-  "new": false
- },
- {
-  "uid": "cn:bytedance:7680764226151844149",
-  "co": "字节游戏",
-  "t": "后端开发（公会方向）实习生 - TikTok直播",
-  "u": "https://jobs.bytedance.com/campus/position/7680764226151844149/detail",
-  "cat": "软件",
-  "suit": false,
   "flag": "",
   "new": false
  },
@@ -6280,16 +6300,6 @@
   "new": false
  },
  {
-  "uid": "cn:zhipu:7569820305662576946",
-  "co": "智谱AI(实习)",
-  "t": "算法实习生-深圳",
-  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7569820305662576946/detail",
-  "cat": "AI",
-  "suit": true,
-  "flag": "",
-  "new": false
- },
- {
   "uid": "cn:zhipu:7572125479491651890",
   "co": "智谱AI(实习)",
   "t": "用户研究实习生",
@@ -6306,6 +6316,16 @@
   "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7439576958671161611/detail",
   "cat": "边缘",
   "suit": false,
+  "flag": "",
+  "new": false
+ },
+ {
+  "uid": "cn:zhipu:7569820305662576946",
+  "co": "智谱AI(实习)",
+  "t": "算法实习生-深圳",
+  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7569820305662576946/detail",
+  "cat": "AI",
+  "suit": true,
   "flag": "",
   "new": false
  },
@@ -6430,21 +6450,21 @@
   "new": false
  },
  {
-  "uid": "cn:zhipu:7486309604495018251",
-  "co": "智谱AI(实习)",
-  "t": "算法实习生",
-  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7486309604495018251/detail",
-  "cat": "AI",
-  "suit": true,
-  "flag": "",
-  "new": false
- },
- {
   "uid": "cn:zhipu:7612905766462408970",
   "co": "智谱AI(实习)",
   "t": "YouTube运营实习生",
   "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7612905766462408970/detail",
   "cat": "运营",
+  "suit": true,
+  "flag": "",
+  "new": false
+ },
+ {
+  "uid": "cn:zhipu:7486309604495018251",
+  "co": "智谱AI(实习)",
+  "t": "算法实习生",
+  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7486309604495018251/detail",
+  "cat": "AI",
   "suit": true,
   "flag": "",
   "new": false
@@ -6480,16 +6500,6 @@
   "new": false
  },
  {
-  "uid": "cn:zhipu:7586983744834849051",
-  "co": "智谱AI(实习)",
-  "t": "项目经理实习生",
-  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7586983744834849051/detail",
-  "cat": "边缘",
-  "suit": false,
-  "flag": "",
-  "new": false
- },
- {
   "uid": "cn:zhipu:7593245670041471238",
   "co": "智谱AI(实习)",
   "t": "AI产品实习生-上海",
@@ -6500,12 +6510,12 @@
   "new": false
  },
  {
-  "uid": "cn:zhipu:7579132774213372206",
+  "uid": "cn:zhipu:7586983744834849051",
   "co": "智谱AI(实习)",
-  "t": "大模型算法实习生",
-  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7579132774213372206/detail",
-  "cat": "AI",
-  "suit": true,
+  "t": "项目经理实习生",
+  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7586983744834849051/detail",
+  "cat": "边缘",
+  "suit": false,
   "flag": "",
   "new": false
  },
@@ -6514,6 +6524,16 @@
   "co": "智谱AI(实习)",
   "t": "AI应用工程师实习生",
   "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7508626312933722431/detail",
+  "cat": "AI",
+  "suit": true,
+  "flag": "",
+  "new": false
+ },
+ {
+  "uid": "cn:zhipu:7579132774213372206",
+  "co": "智谱AI(实习)",
+  "t": "大模型算法实习生",
+  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7579132774213372206/detail",
   "cat": "AI",
   "suit": true,
   "flag": "",
@@ -6550,16 +6570,6 @@
   "new": false
  },
  {
-  "uid": "cn:zhipu:7591800764085307674",
-  "co": "智谱AI(实习)",
-  "t": "海外社媒内容运营实习生",
-  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7591800764085307674/detail",
-  "cat": "运营",
-  "suit": true,
-  "flag": "",
-  "new": false
- },
- {
   "uid": "cn:zhipu:7358369154595260723",
   "co": "智谱AI(实习)",
   "t": "大模型 G-算法实习生-北京",
@@ -6570,11 +6580,11 @@
   "new": false
  },
  {
-  "uid": "cn:zhipu:7594299110267521343",
+  "uid": "cn:zhipu:7591800764085307674",
   "co": "智谱AI(实习)",
-  "t": "大模型解决方案助理实习生",
-  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7594299110267521343/detail",
-  "cat": "FDE",
+  "t": "海外社媒内容运营实习生",
+  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7591800764085307674/detail",
+  "cat": "运营",
   "suit": true,
   "flag": "",
   "new": false
@@ -6590,11 +6600,11 @@
   "new": false
  },
  {
-  "uid": "cn:zhipu:7579149319284164883",
+  "uid": "cn:zhipu:7594299110267521343",
   "co": "智谱AI(实习)",
-  "t": "AI算法数据标注（线下实习）",
-  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7579149319284164883/detail",
-  "cat": "AI",
+  "t": "大模型解决方案助理实习生",
+  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7594299110267521343/detail",
+  "cat": "FDE",
   "suit": true,
   "flag": "",
   "new": false
@@ -6604,6 +6614,16 @@
   "co": "智谱AI(实习)",
   "t": "大模型算法实习生-行业应用-上海",
   "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7487893738174613772/detail",
+  "cat": "AI",
+  "suit": true,
+  "flag": "",
+  "new": false
+ },
+ {
+  "uid": "cn:zhipu:7579149319284164883",
+  "co": "智谱AI(实习)",
+  "t": "AI算法数据标注（线下实习）",
+  "u": "https://zhipu-ai.jobs.feishu.cn/index/position/7579149319284164883/detail",
   "cat": "AI",
   "suit": true,
   "flag": "",
@@ -6830,6 +6850,16 @@
   "new": false
  },
  {
+  "uid": "cn:wanmei:caeb6834-224b-409a-abb3-15ce9d4bb0f6",
+  "co": "完美世界(实习)",
+  "t": "动作设计实习生（日常实习）",
+  "u": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
+  "cat": "边缘",
+  "suit": false,
+  "flag": "",
+  "new": true
+ },
+ {
   "uid": "cn:wanmei:b1cb557f-34aa-4d3d-a3ea-ea16f5375512",
   "co": "完美世界(实习)",
   "t": "unity特效实习生（诛仙手游）",
@@ -6893,16 +6923,6 @@
   "uid": "cn:wanmei:45fb1238-9692-42be-a3f6-12e67c415344",
   "co": "完美世界(实习)",
   "t": "视频创作实习生（海外社媒方向）",
-  "u": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
-  "cat": "边缘",
-  "suit": false,
-  "flag": "",
-  "new": false
- },
- {
-  "uid": "cn:wanmei:cfd9ca04-ab30-46e5-8caf-3138d5c8a5a4",
-  "co": "完美世界(实习)",
-  "t": "编导实习生",
   "u": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
   "cat": "边缘",
   "suit": false,
