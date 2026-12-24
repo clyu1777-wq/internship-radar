@@ -2,19 +2,19 @@
  "date": "2026-12-24",
  "new_jobs": [
   {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557140133",
-   "title": "Applied Scientist Intern - Multi-Person Tracking",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557140133",
+   "company": "Apple",
+   "srckey": "apple",
+   "id": "200702434",
+   "title": "Software Engineer Intern - Core OS",
+   "url": "https://jobs.apple.com/en-us/details/200702434/software-engineer-intern-core-os",
    "flag": ""
   },
   {
-   "company": "完美世界(实习)",
-   "srckey": "cn:wanmei",
-   "id": "caeb6834-224b-409a-abb3-15ce9d4bb0f6",
-   "title": "动作设计实习生（日常实习）",
-   "url": "https://app.mokahr.com/campus-recruitment/pwrd/150080",
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7673124783312570629",
+   "title": "产品设计师（AI漫剧方向）实习生 - 广告业务",
+   "url": "https://jobs.bytedance.com/campus/position/7673124783312570629/detail",
    "flag": ""
   }
  ],
@@ -22,12 +22,12 @@
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 47
+   "streak": 48
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 2
   }
  ],
  "baseline_added": 0
