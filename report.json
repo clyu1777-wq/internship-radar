@@ -1,33 +1,21 @@
 {
- "date": "2026-12-24",
- "new_jobs": [
-  {
-   "company": "Apple",
-   "srckey": "apple",
-   "id": "200702434",
-   "title": "Software Engineer Intern - Core OS",
-   "url": "https://jobs.apple.com/en-us/details/200702434/software-engineer-intern-core-os",
-   "flag": ""
-  },
-  {
-   "company": "字节游戏",
-   "srckey": "cn:bytedance",
-   "id": "7673124783312570629",
-   "title": "产品设计师（AI漫剧方向）实习生 - 广告业务",
-   "url": "https://jobs.bytedance.com/campus/position/7673124783312570629/detail",
-   "flag": ""
-  }
- ],
+ "date": "2026-12-25",
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 48
+   "streak": 49
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 2
+   "streak": 3
+  },
+  {
+   "company": "微软",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 1
   }
  ],
  "baseline_added": 0
