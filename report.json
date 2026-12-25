@@ -1,57 +1,11 @@
 {
- "date": "2026-12-25",
- "new_jobs": [
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557141753",
-   "title": "Research Intern - MSR AI Interaction and Learning",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557141678",
-   "title": "Research Intern - Algorithms for Inference Acceleration",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557138196",
-   "title": "Research Intern - Data Accelerator Pathfinding",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "米哈游(校招)",
-   "srckey": "cn:mihoyo",
-   "id": "10011",
-   "title": "大模型数理评测专家",
-   "url": "https://jobs.mihoyo.com/#/campus/position/10011",
-   "flag": ""
-  },
-  {
-   "company": "字节游戏",
-   "srckey": "cn:bytedance",
-   "id": "7723163993650317573",
-   "title": "游戏系统策划实习生 - ZERO36工作室",
-   "url": "https://jobs.bytedance.com/campus/position/7723163993650317573/detail",
-   "flag": ""
-  }
- ],
+ "date": "2026-12-26",
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 51
-  },
-  {
-   "company": "微软游戏(Xbox/动视暴雪)",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 5
+   "streak": 52
   }
  ],
  "baseline_added": 0
