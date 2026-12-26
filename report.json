@@ -1,21 +1,16 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 54
+   "streak": 55
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 2
-  },
-  {
-   "company": "微软",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 3
   }
  ],
  "baseline_added": 0
