@@ -5,7 +5,12 @@
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 52
+   "streak": 53
+  },
+  {
+   "company": "微软游戏(Xbox/动视暴雪)",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 1
   }
  ],
  "baseline_added": 0
