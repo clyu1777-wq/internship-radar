@@ -1,16 +1,38 @@
 {
  "date": "2026-12-28",
- "new_jobs": [],
+ "new_jobs": [
+  {
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7724248149040777477",
+   "title": "大模型数据评测实习生 - AI数据与安全",
+   "url": "https://jobs.bytedance.com/campus/position/7724248149040777477/detail",
+   "flag": ""
+  },
+  {
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7724247489953777925",
+   "title": "大模型数据标注实习生 - AI数据与安全",
+   "url": "https://jobs.bytedance.com/campus/position/7724247489953777925/detail",
+   "flag": ""
+  }
+ ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 59
+   "streak": 60
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 7
+   "streak": 8
+  },
+  {
+   "company": "微软",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 1
   }
  ],
  "baseline_added": 0
