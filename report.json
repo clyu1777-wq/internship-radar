@@ -1,16 +1,68 @@
 {
  "date": "2026-12-29",
- "new_jobs": [],
+ "new_jobs": [
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "10023",
+   "title": "AI创新应用实习生-绝区零",
+   "url": "https://jobs.mihoyo.com/#/campus/position/10023",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "10021",
+   "title": "LLM预训练数据算法实习生（STEM方向）-基模",
+   "url": "https://jobs.mihoyo.com/#/campus/position/10021",
+   "flag": ""
+  },
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "8935",
+   "title": "大模型-LLM预训练数据算法实习生（Agentic Models）",
+   "url": "https://jobs.mihoyo.com/#/campus/position/8935",
+   "flag": ""
+  },
+  {
+   "company": "网易互娱(2027校招)",
+   "srckey": "cn:163huyu",
+   "id": "4946",
+   "title": "安卓开发工程师（新加坡）",
+   "url": "https://campus.game.163.com/app/job/position?id=102",
+   "flag": ""
+  },
+  {
+   "company": "网易雷火(日常实习)",
+   "srckey": "cn:leihuo",
+   "id": "80706",
+   "title": "平台研发实习生",
+   "url": "https://leihuo.163.com/campus/#/dailyIntern",
+   "flag": ""
+  },
+  {
+   "company": "网易雷火(日常实习)",
+   "srckey": "cn:leihuo",
+   "id": "80686",
+   "title": "游戏海外运营策划习生",
+   "url": "https://leihuo.163.com/campus/#/dailyIntern",
+   "flag": ""
+  },
+  {
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7724658972360280373",
+   "title": "产品运营实习生 - 国际化内容与服务广告",
+   "url": "https://jobs.bytedance.com/campus/position/7724658972360280373/detail",
+   "flag": ""
+  }
+ ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 61
-  },
-  {
-   "company": "微软",
-   "error": "HTTP Error 429: Too Many Requests",
-   "streak": 2
+   "streak": 62
   }
  ],
  "baseline_added": 0
