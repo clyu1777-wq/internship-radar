@@ -1,20 +1,45 @@
 {
  "date": "2026-12-30",
- "new_jobs": [],
+ "new_jobs": [
+  {
+   "company": "库洛游戏",
+   "srckey": "cn:kuro",
+   "id": "7724981550634830123",
+   "title": "企业文化",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7724981550634830123/detail",
+   "flag": ""
+  },
+  {
+   "company": "库洛游戏",
+   "srckey": "cn:kuro",
+   "id": "7615575808341952795",
+   "title": "在研项目-怪物动作",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7615575808341952795/detail",
+   "flag": ""
+  },
+  {
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7725028127223761205",
+   "title": "AI产品实习生（创作与效果评测） - TikTok",
+   "url": "https://jobs.bytedance.com/campus/position/7725028127223761205/detail",
+   "flag": ""
+  }
+ ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 64
+   "streak": 65
   },
   {
-   "company": "微软游戏(Xbox/动视暴雪)",
-   "error": "HTTP Error 429: Too Many Requests",
+   "company": "鹰角网络(校招)",
+   "error": "HTTP Error 405: Not Allowed",
    "streak": 1
   },
   {
-   "company": "微软",
-   "error": "HTTP Error 429: Too Many Requests",
+   "company": "完美世界(实习)",
+   "error": "HTTP Error 405: Not Allowed",
    "streak": 1
   }
  ],
