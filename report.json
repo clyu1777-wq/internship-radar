@@ -1,65 +1,21 @@
 {
- "date": "2026-12-31",
- "new_jobs": [
-  {
-   "company": "微软",
-   "srckey": "ms:pcsx",
-   "id": "1970393557168603",
-   "title": "Research Intern - Large Language Model Foundations",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
-   "flag": "研究岗·常要研究生,正文未抓到"
-  },
-  {
-   "company": "Apple",
-   "srckey": "apple",
-   "id": "200699811",
-   "title": "ML Data Science Intern - LLM Workflows - Music Creation Apps",
-   "url": "https://jobs.apple.com/en-us/details/200699811/ml-data-science-intern-llm-workflows-music-creation-apps",
-   "flag": ""
-  },
-  {
-   "company": "Apple",
-   "srckey": "apple",
-   "id": "200695667",
-   "title": "Software Engineering Intern, Apple Services - Dublin, Ireland",
-   "url": "https://jobs.apple.com/en-us/details/200695667/software-engineering-intern-apple-services-dublin-ireland",
-   "flag": ""
-  },
-  {
-   "company": "米哈游(校招)",
-   "srckey": "cn:mihoyo",
-   "id": "10031",
-   "title": "增长产品（discord运营）",
-   "url": "https://jobs.mihoyo.com/#/campus/position/10031",
-   "flag": ""
-  },
-  {
-   "company": "米哈游(校招)",
-   "srckey": "cn:mihoyo",
-   "id": "10034",
-   "title": "达人营销（网充）",
-   "url": "https://jobs.mihoyo.com/#/campus/position/10034",
-   "flag": ""
-  },
-  {
-   "company": "米哈游(校招)",
-   "srckey": "cn:mihoyo",
-   "id": "10033",
-   "title": "增长产品（网充积分方向）",
-   "url": "https://jobs.mihoyo.com/#/campus/position/10033",
-   "flag": ""
-  }
- ],
+ "date": "2027-01-01",
+ "new_jobs": [],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 68
+   "streak": 69
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 3
+   "streak": 4
+  },
+  {
+   "company": "微软",
+   "error": "HTTP Error 429: Too Many Requests",
+   "streak": 1
   }
  ],
  "baseline_added": 0
