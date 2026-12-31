@@ -1,16 +1,57 @@
 {
  "date": "2026-12-31",
- "new_jobs": [],
+ "new_jobs": [
+  {
+   "company": "米哈游(校招)",
+   "srckey": "cn:mihoyo",
+   "id": "10028",
+   "title": "国际化 AI Agent 算法实习生",
+   "url": "https://jobs.mihoyo.com/#/campus/position/10028",
+   "flag": ""
+  },
+  {
+   "company": "库洛游戏",
+   "srckey": "cn:kuro",
+   "id": "7725284208381298995",
+   "title": "在研项目-客户端开发（3C方向）",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7725284208381298995/detail",
+   "flag": ""
+  },
+  {
+   "company": "库洛游戏",
+   "srckey": "cn:kuro",
+   "id": "7725280383344970038",
+   "title": "在研项目-客户端开发（框架方向）",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7725280383344970038/detail",
+   "flag": ""
+  },
+  {
+   "company": "库洛游戏",
+   "srckey": "cn:kuro",
+   "id": "7522683933827221803",
+   "title": "在研项目-关卡策划",
+   "url": "https://kurogame.jobs.feishu.cn/campus/position/7522683933827221803/detail",
+   "flag": ""
+  },
+  {
+   "company": "字节游戏",
+   "srckey": "cn:bytedance",
+   "id": "7725299742439295285",
+   "title": "游戏社区运营实习生 - 绿洲工作室",
+   "url": "https://jobs.bytedance.com/campus/position/7725299742439295285/detail",
+   "flag": ""
+  }
+ ],
  "failures": [
   {
    "company": "NVIDIA",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 66
+   "streak": 67
   },
   {
    "company": "微软游戏(Xbox/动视暴雪)",
    "error": "HTTP Error 429: Too Many Requests",
-   "streak": 1
+   "streak": 2
   }
  ],
  "baseline_added": 0
