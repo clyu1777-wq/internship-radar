@@ -187,7 +187,7 @@
    "JR2029184",
    "JR2029967"
   ],
-  "fail_streak": 72,
+  "fail_streak": 73,
   "init": true,
   "last_ok": "2026-12-01"
  },
@@ -198,7 +198,7 @@
    "R028072",
    "R028404"
   ],
-  "fail_streak": 7,
+  "fail_streak": 8,
   "init": true,
   "last_ok": "2026-12-30"
  },
@@ -335,9 +335,9 @@
    "1970393557141753",
    "1970393557168603"
   ],
-  "fail_streak": 1,
+  "fail_streak": 0,
   "init": true,
-  "last_ok": "2027-01-01"
+  "last_ok": "2027-01-02"
  },
  "ea:rss": {
   "ids": [
